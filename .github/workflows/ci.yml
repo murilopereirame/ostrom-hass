@@ -5,11 +5,23 @@ on:
     branches: [main]
   pull_request:
 
+# This repository uses SHA-256 object IDs, which actions/checkout does not
+# support yet, so the checkout is done with plain git.
+env:
+  CHECKOUT: |
+    git init -q --object-format=sha256 .
+    git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+    git fetch -q --depth 1 origin "${GITHUB_REF}"
+    git checkout -q FETCH_HEAD
+
 jobs:
   tests:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: eval "$CHECKOUT"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -19,7 +31,10 @@ jobs:
   hassfest:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: eval "$CHECKOUT"
       - uses: home-assistant/actions/hassfest@master
 
   hacs:
