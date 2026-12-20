@@ -1,0 +1,64 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Ostrom",
+        "description": "Create an API client in the [Ostrom Developer Portal](https://developer.ostrom-api.io/) (log in with your Ostrom app account) and paste its credentials here.",
+        "data": {
+          "client_id": "Client ID",
+          "client_secret": "Client secret",
+          "environment": "Environment",
+          "initial_import_days": "History to import on first setup"
+        },
+        "data_description": {
+          "environment": "Use Production for real data. Sandbox returns random test data.",
+          "initial_import_days": "How many days of hourly smart meter data to import into the Energy dashboard the first time."
+        }
+      },
+      "contract": {
+        "title": "Choose a contract",
+        "data": {
+          "contract_id": "Contract"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update Ostrom credentials",
+        "description": "The Ostrom API rejected the stored credentials. Enter a valid client ID and secret.",
+        "data": {
+          "client_id": "Client ID",
+          "client_secret": "Client secret"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid client ID or secret.",
+      "cannot_connect": "Could not reach the Ostrom API.",
+      "no_contracts": "No contracts were found for this account.",
+      "contract_missing": "These credentials do not have access to the configured contract.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This contract is already configured.",
+      "reauth_successful": "Credentials updated."
+    }
+  },
+  "selector": {
+    "environment": {
+      "options": {
+        "production": "Production",
+        "sandbox": "Sandbox (test data)"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "current_price": { "name": "Current price" },
+      "current_spot_price": { "name": "Current spot price" },
+      "lowest_price_today": { "name": "Lowest price today" },
+      "highest_price_today": { "name": "Highest price today" },
+      "average_price_today": { "name": "Average price today" },
+      "last_reading_time": { "name": "Latest smart meter reading" },
+      "last_reading_energy": { "name": "Latest hourly consumption" }
+    }
+  }
+}
