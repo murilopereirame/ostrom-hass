@@ -37,6 +37,8 @@ from .const import (
 
 _LOGGER = logging.getLogger(__name__)
 
+PORTAL_URL = "https://developer.ostrom-api.io/"
+
 USER_SCHEMA = vol.Schema(
     {
         vol.Required(CONF_CLIENT_ID): str,
@@ -120,6 +122,7 @@ class OstromConfigFlow(ConfigFlow, domain=DOMAIN):
             step_id="user",
             data_schema=self.add_suggested_values_to_schema(USER_SCHEMA, user_input),
             errors=errors,
+            description_placeholders={"portal_url": PORTAL_URL},
         )
 
     async def async_step_contract(
