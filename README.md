@@ -1,4 +1,12 @@
-# Ostrom for Home Assistant
+# Ostrom Consumption (Unofficial) for Home Assistant
+
+> **Disclaimer:** This is an independent, unofficial community project. It is not
+> affiliated with, endorsed by, sponsored by or otherwise associated with Ostrom GmbH.
+> Ostrom™ is a trademark of Ostrom GmbH, Berlin; all other trademarks are the
+> property of their respective owners. The name is used only to describe which
+> service this integration connects to. Data comes from the public
+> [Ostrom API](https://docs.ostrom-api.io/) and is provided without any warranty;
+> check your official Ostrom bill for authoritative figures.
 
 Custom integration that imports hourly smart meter consumption from
 [Ostrom](https://www.ostrom.de/) into Home Assistant's long-term statistics, so it
@@ -27,7 +35,7 @@ and the running totals stay consistent.
 
 ### HACS
 1. HACS → Integrations → ⋮ → *Custom repositories* → add this repository as an *Integration*.
-2. Install **Ostrom** and restart Home Assistant.
+2. Install **Ostrom Consumption (Unofficial)** and restart Home Assistant.
 
 ### Manual
 Copy `custom_components/ostrom` into your Home Assistant `config/custom_components/`
@@ -39,7 +47,7 @@ Requires Home Assistant 2025.10 or newer.
 
 1. Log in to the [Ostrom Developer Portal](https://developer.ostrom-api.io/) with
    the Ostrom app account and create an API client. Note the client ID and secret.
-2. In Home Assistant go to *Settings → Devices & services → Add integration → Ostrom*.
+2. In Home Assistant go to *Settings → Devices & services → Add integration → Ostrom Consumption (Unofficial)*.
 3. Enter the client ID and secret, choose **Production**, and choose how many days of
    history to import on first setup (default 365).
 4. If the account has several contracts, pick one. Add the integration again for
@@ -57,6 +65,14 @@ seconds. The Energy dashboard can take up to an hour to show it.
 Choosing **Sandbox** in the setup uses `sandbox.ostrom-api.io`, which returns random
 test data (two contracts: one dynamic, one fixed). Useful to try the integration
 without a real account.
+
+## Legal
+
+This project is not associated with Ostrom GmbH. Ostrom™ is a trademark of
+Ostrom GmbH (see the [Ostrom legal notice](https://www.ostrom.de/en/imprint)).
+For questions about your contract, tariff or bill, contact Ostrom directly. Do not
+contact Ostrom about issues with this integration; use this repository's
+[issue tracker](https://github.com/murilopereirame/ostrom-hass/issues) instead.
 
 ## Development
 
