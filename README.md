@@ -35,7 +35,7 @@ and the running totals stay consistent.
 
 ### HACS
 1. HACS → Integrations → ⋮ → *Custom repositories* → add this repository as an *Integration*.
-2. install **Ostrom Consumption (Unofficial)** and restart Home Assistant.
+2. Install **Ostrom Consumption (Unofficial)** and restart Home Assistant.
 
 ### Manual
 Copy `custom_components/ostrom` into your Home Assistant `config/custom_components/`
