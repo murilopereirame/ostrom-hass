@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Connect to Ostrom",
-        "description": "Create an API client in the [Ostrom Developer Portal](https://developer.ostrom-api.io/) (log in with your Ostrom app account) and paste its credentials here.",
+        "description": "Create an API client in the [Ostrom Developer Portal]({portal_url}) (log in with your Ostrom app account) and paste its credentials here.",
         "data": {
           "client_id": "Client ID",
           "client_secret": "Client secret",
