@@ -1,0 +1,13 @@
+{
+  "domain": "ostrom",
+  "name": "Ostrom",
+  "codeowners": ["@murilopereirame"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/murilopereirame/ostrom-hass",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/murilopereirame/ostrom-hass/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
