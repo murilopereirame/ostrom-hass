@@ -1,6 +1,6 @@
 {
   "domain": "ostrom",
-  "name": "Ostrom",
+  "name": "Ostrom Consumption (Unofficial)",
   "codeowners": ["@murilopereirame"],
   "config_flow": true,
   "dependencies": ["recorder"],

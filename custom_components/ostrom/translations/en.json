@@ -2,8 +2,8 @@
   "config": {
     "step": {
       "user": {
-        "title": "Connect to Ostrom",
-        "description": "Create an API client in the [Ostrom Developer Portal]({portal_url}) (log in with your Ostrom app account) and paste its credentials here.",
+        "title": "Connect to Ostrom (unofficial integration)",
+        "description": "Create an API client in the [Ostrom Developer Portal]({portal_url}) (log in with your Ostrom app account) and paste its credentials here. This integration is not affiliated with or endorsed by Ostrom GmbH.",
         "data": {
           "client_id": "Client ID",
           "client_secret": "Client secret",
@@ -52,13 +52,27 @@
   },
   "entity": {
     "sensor": {
-      "current_price": { "name": "Current price" },
-      "current_spot_price": { "name": "Current spot price" },
-      "lowest_price_today": { "name": "Lowest price today" },
-      "highest_price_today": { "name": "Highest price today" },
-      "average_price_today": { "name": "Average price today" },
-      "last_reading_time": { "name": "Latest smart meter reading" },
-      "last_reading_energy": { "name": "Latest hourly consumption" }
+      "current_price": {
+        "name": "Current price"
+      },
+      "current_spot_price": {
+        "name": "Current spot price"
+      },
+      "lowest_price_today": {
+        "name": "Lowest price today"
+      },
+      "highest_price_today": {
+        "name": "Highest price today"
+      },
+      "average_price_today": {
+        "name": "Average price today"
+      },
+      "last_reading_time": {
+        "name": "Latest smart meter reading"
+      },
+      "last_reading_energy": {
+        "name": "Latest hourly consumption"
+      }
     }
   }
 }
